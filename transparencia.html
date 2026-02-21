@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Transparência — Instituto ProjetosBSBJJ</title>
+    <meta name="description" content="Portal de Transparência do Instituto ProjetosBSBJJ. Acesse nossos documentos institucionais, relatórios, prestações de contas e atas de reuniões.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #000000 0%, #000000 50%, #7c3aed 100%);
+        }
+        .section-gradient {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .doc-link {
+            transition: all 0.2s ease;
+        }
+        .doc-link:hover {
+            transform: translateX(4px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center hover:opacity-80 transition">
+                    <i class="fas fa-fist-raised text-blue-600 text-2xl mr-3"></i>
+                    <span class="text-xl font-bold text-gray-800">Instituto ProjetosBSBJJ</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html#home" class="text-gray-700 hover:text-blue-600 font-medium transition">Início</a>
+                    <a href="index.html#about" class="text-gray-700 hover:text-blue-600 font-medium transition">Sobre</a>
+                    <a href="index.html#impact" class="text-gray-700 hover:text-blue-600 font-medium transition">Impacto</a>
+                    <a href="index.html#testimonials" class="text-gray-700 hover:text-blue-600 font-medium transition">Depoimentos</a>
+                    <a href="index.html#agenda" class="text-gray-700 hover:text-blue-600 font-medium transition">Agenda</a>
+                    <a href="transparencia.html" class="text-blue-600 font-semibold border-b-2 border-blue-600 transition">Transparência</a>
+                    <a href="index.html#contact" class="text-gray-700 hover:text-blue-600 font-medium transition">Contato</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <i class="fas fa-bars text-gray-700 text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html#home" class="block text-gray-700 hover:text-blue-600 font-medium">Início</a>
+                <a href="index.html#about" class="block text-gray-700 hover:text-blue-600 font-medium">Sobre</a>
+                <a href="index.html#impact" class="block text-gray-700 hover:text-blue-600 font-medium">Impacto</a>
+                <a href="index.html#testimonials" class="block text-gray-700 hover:text-blue-600 font-medium">Depoimentos</a>
+                <a href="index.html#agenda" class="block text-gray-700 hover:text-blue-600 font-medium">Agenda</a>
+                <a href="transparencia.html" class="block text-blue-600 font-semibold">Transparência</a>
+                <a href="index.html#contact" class="block text-gray-700 hover:text-blue-600 font-medium">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero-gradient text-white pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+            <div class="inline-flex items-center justify-center bg-white bg-opacity-15 w-20 h-20 rounded-full mb-6">
+                <i class="fas fa-balance-scale text-3xl text-yellow-300"></i>
+            </div>
+            <h1 class="text-4xl lg:text-5xl font-bold mb-4">Portal de Transparência</h1>
+            <p class="text-xl text-blue-100 max-w-2xl mx-auto">
+                Acreditamos na transparência como pilar fundamental. Aqui você encontra nossos
+                documentos institucionais, relatórios e prestações de contas.
+            </p>
+            <!-- Breadcrumb -->
+            <div class="mt-8 flex items-center justify-center gap-2 text-blue-200 text-sm">
+                <a href="index.html" class="hover:text-white transition">Início</a>
+                <i class="fas fa-chevron-right text-xs"></i>
+                <span class="text-white font-medium">Portal de Transparência</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Documentos Institucionais -->
+            <div class="mb-12">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-blue-600 p-3 rounded-xl">
+                        <i class="fas fa-landmark text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Documentos Institucionais</h2>
+                        <p class="text-gray-500 text-sm">Estatuto, CNPJ e registros oficiais</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <a href="ESTATUTO SOCIAL DO INSTITUTO BSB (1).pdf" target="_blank"
+                       class="doc-link flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover:border-blue-300 hover:shadow-md group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-red-50 p-3 rounded-lg">
+                                <i class="fas fa-file-pdf text-red-500 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-800 font-semibold group-hover:text-blue-600 transition">Estatuto Social</p>
+                                <p class="text-gray-400 text-xs mt-1">PDF · Documento oficial</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 group-hover:text-blue-600 transition">
+                            <i class="fas fa-download"></i>
+                        </div>
+                    </a>
+
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-pdf text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Cartão CNPJ</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-alt text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Ata de Fundação</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-200 mb-12">
+
+            <!-- Editais -->
+            <div class="mb-12">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-indigo-600 p-3 rounded-xl">
+                        <i class="fas fa-bullhorn text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Editais</h2>
+                        <p class="text-gray-500 text-sm">Chamadas públicas e convocações</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <a href="Edital_001-2026.pdf" target="_blank"
+                       class="doc-link flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover:border-indigo-300 hover:shadow-md group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-red-50 p-3 rounded-lg">
+                                <i class="fas fa-file-pdf text-red-500 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-800 font-semibold group-hover:text-indigo-600 transition">Edital 001-2026</p>
+                                <p class="text-gray-400 text-xs mt-1">PDF · Assinado</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 group-hover:text-indigo-600 transition">
+                            <i class="fas fa-download"></i>
+                        </div>
+                    </a>
+
+                    <a href="Edital_002-2026_assinado.pdf" target="_blank"
+                       class="doc-link flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 hover:border-indigo-300 hover:shadow-md group">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-red-50 p-3 rounded-lg">
+                                <i class="fas fa-file-pdf text-red-500 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-800 font-semibold group-hover:text-indigo-600 transition">Edital 002-2026</p>
+                                <p class="text-gray-400 text-xs mt-1">PDF · Assinado</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-400 group-hover:text-indigo-600 transition">
+                            <i class="fas fa-download"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!--
+            <hr class="border-gray-200 mb-12">
+
+            Relatórios de Atividades
+            <div class="mb-12">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-green-600 p-3 rounded-xl">
+                        <i class="fas fa-chart-bar text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Relatórios de Atividades</h2>
+                        <p class="text-gray-500 text-sm">Nosso impacto documentado em números</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-pdf text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Relatório Anual 2024</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-alt text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Relatório Semestral — 2º Sem/2024</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-200 mb-12">
+
+            Prestação de Contas
+            <div class="mb-12">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-purple-600 p-3 rounded-xl">
+                        <i class="fas fa-coins text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Prestação de Contas</h2>
+                        <p class="text-gray-500 text-sm">Balancetes e demonstrações financeiras</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-excel text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Balancete — 4º Trim/2024</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-pdf text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">DRE — 2024</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-200 mb-12">
+
+            Atas de Reuniões
+            <div class="mb-12">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-orange-500 p-3 rounded-xl">
+                        <i class="fas fa-file-signature text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Atas de Reuniões</h2>
+                        <p class="text-gray-500 text-sm">Assembleias e deliberações da diretoria</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-alt text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Ata — Assembleia Geral 2024</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-alt text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Ata — Reunião Diretoria Jan/2025</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-200 mb-12">
+
+            Regulamentos
+            <div class="mb-12">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="bg-gray-700 p-3 rounded-xl">
+                        <i class="fas fa-gavel text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800">Regulamentos e Políticas</h2>
+                        <p class="text-gray-500 text-sm">Normas e regimentos internos</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-pdf text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Regimento Interno</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 opacity-50 cursor-not-allowed">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-50 p-3 rounded-lg">
+                                <i class="fas fa-file-alt text-gray-400 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-700 font-semibold">Política de Privacidade</p>
+                                <p class="text-gray-400 text-xs mt-1">Disponível em breve</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-clock text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+            -->
+
+            <!-- Solicitar Documentos Banner -->
+            <div class="bg-blue-600 rounded-2xl p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-5">
+                    <div class="bg-white bg-opacity-20 p-4 rounded-xl shrink-0">
+                        <i class="fas fa-envelope-open-text text-white text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Não encontrou o que procurava?</h3>
+                        <p class="text-blue-100 text-sm">
+                            Entre em contato para solicitar documentos adicionais ou informações sobre o instituto.
+                        </p>
+                    </div>
+                </div>
+                <a href="index.html#contact"
+                   class="shrink-0 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-8 rounded-xl transition whitespace-nowrap">
+                    <i class="fas fa-paper-plane mr-2"></i>
+                    Fazer Solicitação
+                </a>
+            </div>
+
+            <!-- Nota de rodapé -->
+            <div class="mt-8 bg-white rounded-2xl p-6 text-center border border-gray-100 shadow-sm">
+                <i class="fas fa-shield-alt text-blue-600 text-3xl mb-3"></i>
+                <p class="text-gray-600 text-sm max-w-2xl mx-auto">
+                    O Instituto ProjetosBSBJJ é uma organização sem fins lucrativos. Todos os recursos são aplicados diretamente
+                    em nossas atividades sociais. Nossos documentos são disponibilizados em conformidade com os princípios de
+                    transparência e boa governança.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <i class="fas fa-fist-raised text-yellow-400 text-2xl mr-3"></i>
+                <span class="text-xl font-bold">Instituto ProjetosBSBJJ</span>
+            </div>
+            <p>&copy; 2024 Instituto ProjetosBSBJJ. Todos os direitos reservados.</p>
+            <p class="text-sm mt-2">Transformando vidas através do Jiu-Jitsu</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>
